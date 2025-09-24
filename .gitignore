@@ -24,3 +24,11 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# .gitignore
+
+# Ignore the directory where MySQL stores its data
+mysql-data/
+
+# Optional: You might also want to ignore other temporary files
+.docker-compose.yml.swp
